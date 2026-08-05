@@ -5,7 +5,7 @@ feature demonstration**. This is **not** the final production release.
 
 ## 📥 Download
 
-**➡️ [Download the latest preview APK from the Releases page](../../releases/latest)**
+**➡️ [Download the preview APK from the Release page](../../releases/tag/v1.0.0-preview)**
 
 Direct link (current build):
 **[CyberDefense-client-preview.apk](https://github.com/Omariko2611/cyber-defense-client-preview/releases/download/v1.0.0-preview/CyberDefense-client-preview.apk)**
@@ -24,7 +24,7 @@ The APK is attached to the GitHub **Release** — it is **not** stored in this r
 
 ## 📲 Installing on an Android phone
 
-1. Open the [Releases page](../../releases/latest) and download `CyberDefense-client-preview.apk`.
+1. Open the [Release page](../../releases/tag/v1.0.0-preview) and download `CyberDefense-client-preview.apk`.
 2. Tap the downloaded file. Android may say the source isn't allowed — tap **Settings** and
    enable **Allow from this source** (*"Install unknown apps"*), then go back.
 3. Tap **Install**, then **Open**. The **Dashboard** ("Cyber Defense AI") appears.
